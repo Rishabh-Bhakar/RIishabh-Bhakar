@@ -2,12 +2,9 @@
 
 🎓 Computer Science Student from Rajasthan, India
 
-💻 Currently Learning:
-- C++
+🚀 Current Focus:
 - Data Structures & Algorithms
-- PHP & MySQL
-- JavaScript
-- Web Development
+- Full Stack Web Development
 - Python
 
 🚀 Goals:
